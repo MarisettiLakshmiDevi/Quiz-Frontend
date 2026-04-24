@@ -1,0 +1,179 @@
+/* ===============================
+   NEON GLASS NAVBAR — Landing Theme
+================================== */
+
+.neo-nav-container {
+  width: 100%;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+
+  /* Same landing theme gradient */
+  background: linear-gradient(
+    135deg,
+    rgba(11, 18, 32, 0.85),
+    rgba(26, 44, 68, 0.85),
+    rgba(42, 15, 74, 0.85)
+  );
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.45);
+}
+
+.neo-nav-inner {
+  max-width: 1180px;
+  margin: auto;
+  padding: 14px 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Brand */
+.neo-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+}
+
+.neo-logo {
+  width: 60px;
+  height: 60px;
+  border-radius: 12px;
+  object-fit: contain;
+  box-shadow: 0 4px 14px rgba(0, 230, 255, 0.25);
+}
+
+.neo-brand-title {
+  font-size: 1.6rem;
+  font-weight: 700;
+
+  /* Landing Page gradient text */
+  background: linear-gradient(90deg, #dff6ff, #b1cff5);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  letter-spacing: 1px;
+}
+
+/* Navbar links */
+.neo-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+}
+
+.neo-nav-links a {
+  color: #cfe8ff;
+  text-decoration: none;
+  font-weight: 500;
+  position: relative;
+  transition: 0.3s;
+}
+
+.neo-nav-links a:hover {
+  color: #ffffff;
+  text-shadow: 0 0 8px #00eaff;
+}
+
+/* Neon underline */
+.neo-nav-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  height: 2px;
+  width: 0;
+  background: linear-gradient(90deg, #00eaff, #0b8bff);
+  transition: width 0.3s;
+}
+.neo-nav-links a:hover::after {
+  width: 100%;
+}
+
+/* Username */
+.neo-username {
+  color: #cfeaff;
+  font-weight: 600;
+}
+
+/* Logout button */
+.neo-logout {
+  background: linear-gradient(90deg, #ff6482, #ff83a3);
+  border: none;
+  padding: 8px 14px;
+  border-radius: 10px;
+  color: white;
+  font-weight: 600;
+  box-shadow: 0 4px 14px rgba(255, 130, 170, 0.35);
+  transition: 0.3s ease;
+}
+
+.neo-logout:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(255, 130, 170, 0.55);
+}
+
+/* Mobile toggle */
+.neo-menu-toggle {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 5px;
+}
+
+.neo-menu-toggle span {
+  width: 28px;
+  height: 3px;
+  background: #e8f4ff;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+/* Toggle animation */
+.neo-menu-toggle.active span:nth-child(1) {
+  transform: translateY(8px) rotate(45deg);
+}
+.neo-menu-toggle.active span:nth-child(2) {
+  opacity: 0;
+}
+.neo-menu-toggle.active span:nth-child(3) {
+  transform: translateY(-8px) rotate(-45deg);
+}
+
+/* Mobile Menu */
+@media (max-width: 768px) {
+  .neo-menu-toggle {
+    display: flex;
+  }
+
+  .neo-nav-links {
+    position: absolute;
+    right: 0;
+    top: 80px;
+    width: 100%;
+    flex-direction: column;
+    gap: 16px;
+
+    padding: 20px 0;
+    background: rgba(12, 20, 38, 0.94);
+    backdrop-filter: blur(14px);
+
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-20px);
+    transition: all 0.3s;
+  }
+
+  .neo-nav-links.open {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+
+  .neo-nav-links a {
+    font-size: 1.2rem;
+  }
+}

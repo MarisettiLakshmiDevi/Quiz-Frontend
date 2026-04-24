@@ -1,0 +1,372 @@
+/* src/styles/QuizX-redesign.css */
+
+/* Page background */
+.main-quiz-page {
+  background: linear-gradient(135deg, #1e3c72 0%, #2a5298 40%, #6a11cb 100%);
+}
+.quiz-page {
+  min-height: 70vh;
+  padding: 32px 20px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  color: #e6eef8;
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial;
+}
+
+/* Card */
+.card-panel {
+  width: min(1100px, 96%);
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.393),
+    rgba(255, 255, 255, 0.26)
+  );
+  border-radius: 14px;
+  padding: 40px 22px !important;
+}
+.card-panel1 {
+  width: min(1100px, 96%);
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.856),
+    rgba(255, 255, 255, 0.751)
+  );
+  border-radius: 14px;
+  padding: 40px 22px !important;
+}
+
+.fw-bold-name{
+  color: black;
+  font-weight: bold;
+  
+}
+.Progress{
+  color: black;
+  font-weight: bold;
+
+}
+
+.profile-container{
+  background-color: #b4bcd1;
+  padding: 5px 0px 5px 10px;
+   width: min(200px, 96%);
+  border-radius: 10px;
+}
+
+.start-quiz-btn {
+  display: flex;
+  margin-top: 30px;
+}
+/* Avatar */
+.avatar {
+  width: 52px;
+  height: 52px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #7c4dff, #00c6ff);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 700;
+  font-size: 18px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45);
+}
+
+/* Timer box */
+.timer-box .time-remaining {
+  font-size: 1rem;
+  font-weight: 700;
+  
+}
+
+.timer-box .time-remaining {
+  color: green;
+  font-weight: bold;
+}
+.timer-box .time-remaining.danger {
+  color: #ff6b6b;
+    font-weight: bold;
+}
+
+/* Question card styles */
+.question-card {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.02),
+    rgba(255, 255, 255, 0.01)
+  );
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.04);
+}
+.question-title {
+  font-size: 0.95rem;
+  color: #dbeafe;
+}
+.question-text {
+  font-size: 1.05rem;
+  margin-bottom: 8px;
+  color: #e6eef8;
+}
+
+/* Options */
+.options-list {
+  display: grid;
+  gap: 10px;
+}
+.option-item {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.03);
+  cursor: pointer;
+  transition: transform 0.12s ease, box-shadow 0.12s ease, background 0.12s ease;
+}
+.option-item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(2, 6, 23, 0.6);
+  background: rgba(77, 163, 255, 0.06);
+}
+.option-item.selected {
+  background: linear-gradient(90deg, #2563eb, #7c4dff);
+  color: #fff;
+  box-shadow: 0 10px 30px rgba(37, 117, 252, 0.18);
+  border: none;
+}
+.option-label {
+  min-width: 34px;
+  height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.03);
+  font-weight: 700;
+}
+
+/* Side panel */
+.side-panel {
+  background: rgba(255, 255, 255, 0.02);
+  border-radius: 12px;
+  padding: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+.question-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+.pager-btn {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  border: 1px solid rgba(222, 29, 29, 0.427);
+  background-color: rgba(222, 29, 29, 0.427);
+  
+  color: #cbd5e1;
+  cursor: pointer;
+  transition: all 0.12s ease;
+}
+.pager-btn:hover {
+  transform: translateY(-4px);
+}
+.pager-btn.active {
+  background: linear-gradient(90deg, #2563eb, #7c4dff);
+  color: #fff;
+  border: none;
+  box-shadow: 0 8px 22px rgba(37, 117, 252, 0.14);
+}
+.pager-btn.done {
+  background: #10b981;
+  color: #fff;
+  border: none;
+}
+
+/* Buttons */
+.btn-primary,
+.btn-success {
+  border-radius: 10px;
+  padding: 8px 14px;
+}
+
+/* Instruction list */
+.instruction-list {
+  margin-left: 18px;
+  color: #cbd5e1;
+  line-height: 2;
+  font-weight: 500;
+}
+
+.form-check-custom {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.form-check-custom .form-check-input {
+  margin-top: 4px;
+}
+
+.form-check-custom .form-check-label {
+  line-height: 1.4;
+  padding-top: 5px;
+  color: black;
+  font-size: 0.95rem;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .card-panel {
+    padding: 16px;
+  }
+  .avatar {
+    width: 46px;
+    height: 46px;
+  }
+  .question-grid {
+    gap: 6px;
+  }
+}
+@media (max-width: 768px) {
+  .card-panel {
+    padding: 12px;
+  }
+  .question-grid {
+    justify-content: center;
+  }
+  .option-item {
+    padding: 10px;
+  }
+}
+
+/* ============================
+   🌐 MODERN QUESTION CARD UI
+=============================== */
+.qx-card-modern {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-radius: 20px;
+  padding: 24px 28px;
+  margin-bottom: 20px;
+  box-shadow: 0 6px 30px rgba(0, 0, 0, 0.25);
+  transition: all 0.3s ease;
+}
+
+/* Question Text */
+.qx-question-text {
+  color: black;
+  font-size: 1.50rem;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  margin-bottom: 20px;
+ 
+  padding: 10px;
+  border-radius: 10px;
+  
+    border-left: 6px solid #ff4f6b;
+  background: linear-gradient(
+    135deg,
+    rgba(255, 80, 110, 0.15),
+    rgba(255, 80, 110, 0.05)
+  );
+  box-shadow: 0 0 20px rgba(255, 80, 109, 0.584);
+  
+}
+
+/* Options Wrapper */
+.qx-options-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* ============================
+   🔘 Option Modern UI
+=============================== */
+.qx-option-modern {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 16px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+
+  border: 1px solid rgba(0, 0, 0, 0.322);
+  cursor: pointer;
+  position: relative;
+  transition: 0.25s ease;
+}
+
+.qx-option-modern:hover {
+  background: rgba(255, 255, 255, 0.13);
+  transform: translateY(-2px);
+}
+
+/* Option Active State */
+.qx-option-modern.active {
+  background: linear-gradient(135deg, #25eb4373, #61ed3ad2);
+  border-color: transparent;
+  box-shadow: 0 0 20px rgba(58, 237, 91, 0.6);
+}
+
+/* Small neon ring */
+.qx-option-modern .qx-option-glow {
+  position: absolute;
+  inset: 0;
+  border-radius: 14px;
+  box-shadow: 0 0 10px rgba(3, 148, 24, 0.6);
+  pointer-events: none;
+}
+
+/* Radio Hidden */
+.qx-option-modern input[type="radio"] {
+  display: none;
+}
+
+/* Option Letter Badge */
+.qx-option-index {
+  background: rgba(43, 159, 248, 0.12);
+  padding: 6px 12px;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color:black;
+}
+
+/* Option Text */
+.qx-option-text {
+  flex: 1;
+  color:black;
+  font-size: 1.01rem;
+  font-weight: 400;
+}
+
+/* Empty Options */
+.qx-empty-options {
+  font-size: 0.9rem;
+  color: #b4bcd1;
+  padding-left: 6px;
+}
+
+/* ============================
+   📱 Responsive
+=============================== */
+@media (max-width: 576px) {
+  .qx-card-modern {
+    padding: 20px;
+  }
+  .qx-question-text {
+    font-size: 1.15rem;
+  }
+  .qx-option-modern {
+    padding: 12px;
+  }
+}
